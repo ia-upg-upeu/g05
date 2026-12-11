@@ -7,9 +7,9 @@
 |---|---|
 | **Grupo** | grupo 5 |
 | **Integrantes** | <Andrés Marcelo Yauricasa Céspedes (@usuario1)>, Jorge Luis Padilla Vento (@estadisticasinvestigacion832-jlpv), <Patricia Padilla Vento (@usuario2)> |
-| **Cliente** | <real o ficticio; si usan una propuesta de caso del profesor, indíquenlo> |
-| **Modalidad** | < multimodal> |
-| **Estado** | CP1 ☐X · CP2 ☐ · Artículo ☐ · CP3 ☐ · CP4 ☐ · Final ☐ |
+| **Cliente** | Poder Judicial del Perú (Cortes Superiores de Justicia — Oficinas de Planeamiento y Presupuesto, PPR Programa 0054) |
+| **Modalidad** | multimodal |
+| **Estado** | CP1 (×) · CP2 ☐ · Artículo ☐ · CP3 ☐ · CP4 ☐ · Final ☐ |
 
 ## 1. Problema y cliente (CP1)
 Las oficinas de Planeamiento, Presupuesto y Gerencia de Administración Distrital de las Cortes Superiores de Justicia del Poder Judicial del Perú, especialmente los equipos encargados de los Programas Presupuestales por Resultados (PPR), no cuentan con una herramienta automatizada que permita pronosticar la carga procesal futura, considerando la coherencia entre los niveles jerárquicos, los patrones estacionales y el sustento normativo. Esta situación dificulta la planificación y la asignación adecuada y oportuna de los recursos necesarios para atender la demanda judicial.<br>
