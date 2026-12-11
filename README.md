@@ -28,7 +28,7 @@ Mediante la evaluación de la precisión de los pronósticos utilizando MAE, RMS
 
 | Desempeño | Entorno | Actuadores | Sensores |
 |---|---|---|---|
-| <métricas> | <dónde opera> | <qué produce> | <qué entradas recibe> |
+| <**Métricas cuantitativas del pronóstico:**<br>• WAPE ≤ 0.15 (error porcentual ponderado)<br>• MASE < 1.0 (superación del ingenuo estacional)<br>• Cobertura 80% ≈ 0.80 (intervalos P10-P90 calibrados)<br>• WQL y CRPS~ (calidad probabilística)<br><br>**Coherencia jerárquica:**<br>• `abs(total - suma_partes) / total < 0.01`<br><br>**Fidelidad documental:**<br>• 0 alucinaciones de cifras (todas provienen de `PRED_STORE` vía Pandas)<br><br>**Tiempo de respuesta:**<br>• < 1 segundo por consulta (inferencia local)> | <dónde opera> | <qué produce> | <qué entradas recibe> |
 
 ## 2. Artículo científico base (CP1 · validado por el profesor)
 > Referencia completa, enlace (DOI/arXiv) y, en 3–5 líneas, qué propone el artículo y qué parte se usará en el proyecto.
