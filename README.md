@@ -12,7 +12,10 @@
 | **Estado** | CP1 ☐X · CP2 ☐ · Artículo ☐ · CP3 ☐ · CP4 ☐ · Final ☐ |
 
 ## 1. Problema y cliente (CP1)
-> ¿Qué problema real resuelven? ¿Quién es el cliente o usuario? ¿Por qué importa? ¿Cómo sabremos que la solución funciona (métricas de éxito)?
+> ¿Qué problema real resuelven? 
+La falta de herramientas automatizadas y confiables para pronosticar la carga procesal futura, mantener la coherencia entre las proyecciones y respaldar las decisiones de gestión judicial.
+> > ¿Qué problema real resuelven? ¿Quién es el cliente o usuario? ¿Por qué importa? ¿Cómo sabremos que la solución funciona (métricas de éxito)?
+> > ¿Qué problema real resuelven? ¿Quién es el cliente o usuario? ¿Por qué importa? ¿Cómo sabremos que la solución funciona (métricas de éxito)?
 
 <texto>
 
