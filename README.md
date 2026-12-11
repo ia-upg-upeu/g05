@@ -6,7 +6,7 @@
 | | |
 |---|---|
 | **Grupo** | grupo 5 |
-| **Integrantes** | <Andrés Marcelo Yauricasa Céspedes (@usuario1)>, Jorge Luis Padilla Vento (@estadisticasinvestigacion832-jlpv), <Patricia Padilla Vento (@usuario2)> |
+| **Integrantes** | Andrés Marcelo Yauricasa Céspedes (andresyauricasa@gmail.com), Jorge Luis Padilla Vento (@estadisticasinvestigacion832-jlpv), Patricia Padilla Vento (Patricia.padilla@upeu.edu.pe) |
 | **Cliente** | Poder Judicial del Perú (Cortes Superiores de Justicia — Oficinas de Planeamiento y Presupuesto, PPR Programa 0054) |
 | **Modalidad** | multimodal |
 | **Estado** | CP1 (×) · CP2 ☐ · Artículo ☐ · CP3 ☐ · CP4 ☐ · Final ☐ |
