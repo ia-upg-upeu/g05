@@ -9,7 +9,7 @@
 | **Integrantes** | <Andrés Marcelo Yauricasa Céspedes (@usuario1)>, <Jorge Luis Padilla Vento (@estadisticasinvestigacion832-jlpv)>, <Patricia Padilla Vento (@usuario2)> |
 | **Cliente** | <real o ficticio; si usan una propuesta de caso del profesor, indíquenlo> |
 | **Modalidad** | <texto / imagen / multimodal> |
-| **Estado** | CP1 ☐x · CP2 ☐ · Artículo ☐ · CP3 ☐ · CP4 ☐ · Final ☐ |
+| **Estado** | CP1 ☐ · CP2 ☐ · Artículo ☐ · CP3 ☐ · CP4 ☐ · Final ☐ |
 
 ## 1. Problema y cliente (CP1)
 > ¿Qué problema real resuelven? ¿Quién es el cliente o usuario? ¿Por qué importa? ¿Cómo sabremos que la solución funciona (métricas de éxito)?
