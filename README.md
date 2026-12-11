@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| **Grupo** | gXX |
-| **Integrantes** | <Nombre 1 (@usuario1)>, <Nombre 2 (@usuario2)> |
+| **Grupo** | grupo 5 |
+| **Integrantes** | <Andrés Marcelo Yauricasa Céspedes (@usuario1)>, <Jorge Luis Padilla Vento (@usuario2)>, <Patricia Padilla Vento (@usuario2)> |
 | **Cliente** | <real o ficticio; si usan una propuesta de caso del profesor, indíquenlo> |
 | **Modalidad** | <texto / imagen / multimodal> |
 | **Estado** | CP1 ☐ · CP2 ☐ · Artículo ☐ · CP3 ☐ · CP4 ☐ · Final ☐ |
