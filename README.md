@@ -8,7 +8,7 @@
 | **Grupo** | grupo 5 |
 | **Integrantes** | <Andrés Marcelo Yauricasa Céspedes (@usuario1)>, <Jorge Luis Padilla Vento (@estadisticasinvestigacion832-jlpv)>, <Patricia Padilla Vento (@usuario2)> |
 | **Cliente** | <real o ficticio; si usan una propuesta de caso del profesor, indíquenlo> |
-| **Modalidad** | <texto / imagen / multimodal> |
+| **Modalidad** | < multimodal> |
 | **Estado** | CP1 ☐X · CP2 ☐ · Artículo ☐ · CP3 ☐ · CP4 ☐ · Final ☐ |
 
 ## 1. Problema y cliente (CP1)
