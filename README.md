@@ -13,7 +13,7 @@
 
 ## 1. Problema y cliente (CP1)
 > ¿Qué problema real resuelven? 
-La falta de herramientas automatizadas y confiables para pronosticar la carga procesal futura, mantener la coherencia entre las proyecciones y respaldar las decisiones de gestión judicial.\n
+La falta de herramientas automatizadas y confiables para pronosticar la carga procesal futura, mantener la coherencia entre las proyecciones y respaldar las decisiones de gestión judicial.<br>
 > ¿Quién es el cliente o usuario?
 Los principales usuarios son las oficinas de Planeamiento, Presupuesto y Gerencia de Administración Distrital de las Cortes Superiores de Justicia del Poder Judicial del Perú, especialmente los equipos responsables de los Programas Presupuestales por Resultados (PPR).
 > ¿Por qué importa?
