@@ -15,9 +15,9 @@
 > ¿Qué problema real resuelven? 
 La falta de herramientas automatizadas y confiables para pronosticar la carga procesal futura, mantener la coherencia entre las proyecciones y respaldar las decisiones de gestión judicial.<br>
 > ¿Quién es el cliente o usuario?
-Los principales usuarios son las oficinas de Planeamiento, Presupuesto y Gerencia de Administración Distrital de las Cortes Superiores de Justicia del Poder Judicial del Perú, especialmente los equipos responsables de los Programas Presupuestales por Resultados (PPR).
+Los principales usuarios son las oficinas de Planeamiento, Presupuesto y Gerencia de Administración Distrital de las Cortes Superiores de Justicia del Poder Judicial del Perú, especialmente los equipos responsables de los Programas Presupuestales por Resultados (PPR).<br>
 > ¿Por qué importa?
-Porque permite anticipar la demanda judicial, mejorar la planificación y facilitar la asignación oportuna de recursos presupuestales, contribuyendo a una gestión judicial más eficiente y a una atención oportuna de los procesos.
+Porque permite anticipar la demanda judicial, mejorar la planificación y facilitar la asignación oportuna de recursos presupuestales, contribuyendo a una gestión judicial más eficiente y a una atención oportuna de los procesos.<br>
 > ¿Cómo sabremos que la solución funciona (métricas de éxito)?
 Mediante la evaluación de la precisión de los pronósticos utilizando MAE, RMSE y MAPE; la coherencia jerárquica entre las proyecciones; la capacidad de identificar patrones estacionales y la pertinencia de las respuestas del asistente conversacional.
 
