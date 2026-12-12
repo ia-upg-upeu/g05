@@ -174,7 +174,7 @@ Esta arquitectura (herramientas deterministas + LLM como redactor opcional) es l
 
 
 ## 7. Resultados, riesgos y limitaciones (Final)
-> Resultados finales, análisis de errores, riesgos éticos y de seguridad (privacidad, alucinaciones, sesgos) y limitaciones.
+
 ### 7.1 Resultados finales
 
 El sistema fue evaluado bajo un protocolo cronológico estricto sin fuga de datos, con entrenamiento en el periodo enero 2012 – diciembre 2024 (156 meses), validación en el año 2025 (12 meses) y prueba ciega en enero – octubre 2026 (10 meses nunca vistos durante el ajuste). La línea base de referencia es el Seasonal Naive (t-12), que para cada mes del horizonte repite el valor observado en el mismo mes del año anterior, y que sirve como denominador del MASE. Las métricas reportadas son WAPE (error porcentual ponderado, robusto a ceros), MASE (error absoluto medio escalado respecto al ingenuo estacional), Cobertura 80% (fracción de valores reales dentro del intervalo P10-P90), WQL (weighted quantile loss) y CRPS aproximado, todas definidas en la sección D del artículo base de Ansari et al. (2024).
