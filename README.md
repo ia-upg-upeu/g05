@@ -111,7 +111,7 @@ El Tabla observamos **Seasonal Naive** (repetir el mismo mes del año anterior) 
 | **Con la mejora** (Chronos-T5 Fine-Tuned, Prueba 2026) | 0.6546 | 1.7153 | WAPE +959% · MASE +959% respecto al Naive en error puntual. Pero **−14.2% de WAPE y −14.8% de MASE respecto al propio Zero-Shot**, replicando el hallazgo  del artículo: el fine-tuning mejora significativamente el desempeño agregado. |
 
 ## 6. Aplicación con LLM/VLM: RAG y/o agentes (CP4)
-> Arquitectura (diagrama), componentes, herramientas del agente, fuente de documentos del RAG y ejemplos de uso.
+
 ### 6.1 Arquitectura del sistema (diagrama de flujo)
 El sistema implementa un flujo **Agente + RAG con herramientas deterministas**, una arquitectura deliberada para el dominio judicial, donde la integridad de las cifras es innegociable. La arquitectura, reflejada en la estructura del repositorio (`src/rag/`, `src/app/pages/`, `scripts/`), es la siguiente:
 
