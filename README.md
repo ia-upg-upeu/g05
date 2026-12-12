@@ -41,8 +41,6 @@ Mediante la evaluación de la precisión de los pronósticos utilizando MAE, RMS
 -  **Enlace:** https://arxiv.org/abs/2403.07815
 
 ## 3. Datos (CP2)
-> Fuente, licencia, tamaño, partición (entrenamiento/validación/prueba), preprocesamiento y riesgos (privacidad, sesgos).
-> **Los datos completos no van al repositorio**: dejen aquí el enlace y las instrucciones de descarga (ver `data/README.md`).
 **Fuente**: Los datos utilizados en este proyecto provienen de los registros estadísticos abiertos del Poder Judicial del Perú, publicados en el portal de transparencia institucional. **Licencia** :Se trata de información agregada de dominio público, sin restricciones de uso académico, que documenta la carga procesal mensual por distrito judicial y especialidad. El archivo Data_Carga_Procesal.csv contiene:
 
 | Atributo | Valor |
