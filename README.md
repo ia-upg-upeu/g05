@@ -13,13 +13,13 @@
 
 ## 1. Problema y cliente (CP1)
 Las oficinas de Planeamiento, Presupuesto y Gerencia de Administración Distrital de las Cortes Superiores de Justicia del Poder Judicial del Perú, especialmente los equipos encargados de los Programas Presupuestales por Resultados (PPR), no cuentan con una herramienta automatizada que permita pronosticar la carga procesal futura, considerando la coherencia entre los niveles jerárquicos, los patrones estacionales y el sustento normativo. Esta situación dificulta la planificación y la asignación adecuada y oportuna de los recursos necesarios para atender la demanda judicial.<br>
-> ¿Qué problema real resuelven? 
+> ¿Qué problema real resuelven? <br>
 La falta de herramientas automatizadas y confiables para pronosticar la carga procesal futura, mantener la coherencia entre las proyecciones y respaldar las decisiones de gestión judicial.<br>
-> ¿Quién es el cliente o usuario?
+> ¿Quién es el cliente o usuario?<br>
 Los principales usuarios son las oficinas de Planeamiento, Presupuesto y Gerencia de Administración Distrital de las Cortes Superiores de Justicia del Poder Judicial del Perú, especialmente los equipos responsables de los Programas Presupuestales por Resultados (PPR).<br>
-> ¿Por qué importa?
+> ¿Por qué importa?<br>
 Porque permite anticipar la demanda judicial, mejorar la planificación y facilitar la asignación oportuna de recursos presupuestales, contribuyendo a una gestión judicial más eficiente y a una atención oportuna de los procesos.<br>
-> ¿Cómo sabremos que la solución funciona (métricas de éxito)?
+> ¿Cómo sabremos que la solución funciona (métricas de éxito)?<br>
 Mediante la evaluación de la precisión de los pronósticos utilizando MAE, RMSE y MAPE; la coherencia jerárquica entre las proyecciones; la capacidad de identificar patrones estacionales y la pertinencia de las respuestas del asistente conversacional.
 
 <texto>
