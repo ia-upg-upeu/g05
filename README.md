@@ -136,7 +136,7 @@ En la tabla se observa cada componente está implementado y en ejecución dentro
 
 ### 6.3 Herramientas del agente (tool use) <br>
 El agente expone tres herramientas deterministas que el orquestador invoca antes de generar la respuesta. Ninguna cifra que llega al usuario proviene de un modelo generativo:
-### Herramienta 1 — `consultar_carga(distrito, horizonte)`
+### Herramienta 1 - consultar_carga(distrito, horizonte)
 
 Consulta el motor de pronóstico sobre `PRED_STORE[("Chronos-T5 Fine-Tuned", horizonte)]["median"][distrito]` y `["quantiles"][distrito]`. Retorna: carga histórica media, pronóstico mediana, total proyectado, tendencia (creciente/decreciente) e intervalo 80% (P10-P90) del último mes. **Garantía:** las cifras se leen directamente del artefacto pickle generado por el pipeline de entrenamiento; el modelo de lenguaje no participa en su cálculo.
 
