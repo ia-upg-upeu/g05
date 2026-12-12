@@ -116,14 +116,24 @@ El **Seasonal Naive** (repetir el mismo mes del año anterior) es una línea bas
 > Arquitectura (diagrama), componentes, herramientas del agente, fuente de documentos del RAG y ejemplos de uso.
 ### 6.1 Arquitectura del sistema (diagrama de flujo)
 El sistema implementa un flujo **Agente + RAG con herramientas deterministas**, una arquitectura deliberada para el dominio judicial, donde la integridad de las cifras es innegociable. La arquitectura, reflejada en la estructura del repositorio (`src/rag/`, `src/app/pages/`, `scripts/`), es la siguiente:
+
 <img width="1100" height="500" alt="image" src="https://github.com/ia-upg-upeu/g05/blob/main/docs/flujo_v2.jpeg" />
+
 Principio de diseño clave: las cifras viajan por el camino determinista (Pandas sobre PRED_STORE.pkl), nunca por un modelo generativo. La capa de redacción ensambla el texto sobre un contexto ya verificado. Esta separación entre cálculo y redacción es el núcleo del diseño y lo que hace al sistema auditable ante un jurado o un auditor del Poder Judicial.
+### 6.2 Componentes implementados
 
-
-```
-usuario → app/ → recuperador (RAG) → LLM/VLM → respuesta
-                   └→ herramientas del agente
-```
+| Componente | Módulo / archivo | Rol | Capa de implementación |
+| :--- | :--- | :--- | :--- |
+| **Interfaz de usuario** | `pages/2_Asistente.py` | Captura pregunta + filtros (distrito, horizonte) | Streamlit |
+| **Orquestador** | `agente_judicial()` en `src/rag/agent.py` | Coordina herramientas + RAG + generación | Python |
+| **Herramienta de cifras** | `consultar_carga()` en `src/rag/agent.py` | Lee `PRED_STORE` vía Pandas; devuelve mediana, total proyectado, tendencia, intervalo P10-P90 | Pandas determinista |
+| **Recuperador RAG** | `buscar_normativa()` en `src/rag/corpus.py` | Retrieval sobre el corpus normativo del PJ | Keywords + índice FAISS/bge-m3 |
+| **Corpus documental** | `CORPUS_PJ` en `src/rag/corpus.py` + `data/corpus_pj/` | Directivas del Poder Judicial del Perú (PDF/TXT) | Corpus versionado |
+| **Indexador** | `scripts/index_corpus.py` | Construye el índice vectorial del corpus | FAISS + BAAI/bge-m3 |
+| **Capa de redacción** | `generate_report()` en `src/rag/agent.py` | Ensambla la respuesta sobre el contexto estructurado | Plantillas deterministas + conector LLM |
+| **Motor de pronóstico** | `src/models/chronos.py` + `PRED_STORE.pkl` | Chronos-T5-Small fine-tuned (46M params) | Hugging Face `chronos` |
+| **Conector generativo** | `src/rag/agent.py` | Interfaz para Qwen2.5-7B-Instruct / Llama-3.1-8B vía Groq API | API + transformers |
+En la tabla se observa cada componente está implementado y en ejecución dentro de la app. La capa generativa admite dos modos de operación —plantillas deterministas (modo por defecto, garantiza trazabilidad) y conector LLM (modo enriquecido, para redacción natural)— conmutables por configuración en src/config.py (LLM_PROVIDER: groq | local). El sistema no depende del LLM para ninguna cifra; el LLM solo mejora la fluidez del texto.
 
 
 
