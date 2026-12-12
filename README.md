@@ -134,7 +134,8 @@ Principio de diseño clave: las cifras viajan por el camino determinista (Pandas
 
 En la tabla se observa cada componente está implementado y en ejecución dentro de la app. La capa generativa admite dos modos de operación plantillas deterministas (modo por defecto, garantiza trazabilidad) y conector LLM (modo enriquecido, para redacción natural)— conmutables por configuración en src/config.py (LLM_PROVIDER: groq | local). El sistema no depende del LLM para ninguna cifra; el LLM solo mejora la fluidez del texto.
 
-
+### 6.3 Herramientas del agente (tool use) <br>
+El agente expone tres herramientas deterministas que el orquestador invoca antes de generar la respuesta. Ninguna cifra que llega al usuario proviene de un modelo generativo:
 
 ## 7. Resultados, riesgos y limitaciones (Final)
 > Resultados finales, análisis de errores, riesgos éticos y de seguridad (privacidad, alucinaciones, sesgos) y limitaciones.
