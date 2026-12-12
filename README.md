@@ -155,6 +155,16 @@ El corpus normativo se almacena en data/corpus_pj/ (formato PDF/TXT) y se indexa
 | **Resolución Administrativa N° 123-2024-PJ** | Vacaciones judiciales de febrero reducen producción ~40%; picos de cierre de año (nov-dic) incrementan ingresos ~25% |
 | **Acuerdo de Sala Plena N° 15-2023** | Meta institucional: reducir carga pendiente 15% al cierre de cada año fiscal; mesas de trabajo por especialidad |
 
+### 6.7 Justificación del diseño determinista
+
+El asistente prioriza un **esquema determinista con herramientas sobre datos reales** por tres principios del dominio judicial:
+
+1. **Cero alucinación de cifras.** Las proyecciones numéricas (mediana, total proyectado, intervalo P10-P90) se consultan directamente desde `PRED_STORE` vía Pandas. El modelo de lenguaje, cuando se activa, solo redacta texto sobre cifras ya calculadas.
+2. **Trazabilidad normativa.** Cada respuesta cita la directiva exacta del Poder Judicial del Perú, garantizando que el gestor pueda verificar la fuente en el corpus indexado.
+3. **Reproducibilidad.** La misma pregunta produce la misma respuesta, requisito esencial para auditorías y decisiones presupuestales sujetas a control.
+
+Esta arquitectura (herramientas deterministas + LLM como redactor opcional) es la recomendada en dominios de alto riesgo como el judicial, financiero o médico. El artículo base de Chronos (Ansari et al., 2024) no aborda el componente de lenguaje natural. su alcance es el pronóstico probabilístico, por lo que la capa conversacional es una contribución propia del proyecto, diseñada para no comprometer la integridad numérica del motor.
+
 ## 7. Resultados, riesgos y limitaciones (Final)
 > Resultados finales, análisis de errores, riesgos éticos y de seguridad (privacidad, alucinaciones, sesgos) y limitaciones.
 
