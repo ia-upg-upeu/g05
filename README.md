@@ -46,8 +46,14 @@ Mediante la evaluación de la precisión de los pronósticos utilizando MAE, RMS
 **Fuente**: Los datos utilizados en este proyecto provienen de los registros estadísticos abiertos del Poder Judicial del Perú, publicados en el portal de transparencia institucional. **Licencia** :Se trata de información agregada de dominio público, sin restricciones de uso académico, que documenta la carga procesal mensual por distrito judicial y especialidad. El archivo Data_Carga_Procesal.csv contiene:
 
 | Atributo | Valor |
-|---|---|
-| Registros |554,876 filas |
+| :--- | :--- |
+| **Registros** | 554,876 filas |
+| **Columnas** | 9 (`PERIODO`, `NRO_MES`, `DISTRITO_JUDICIAL`, `ETAPA`, `TIPO_VARIABLE`, `ESPECIALIDAD`, `TIPO_ORGANO`, `TIPO_DE_PROCESO`, `CARGA`) |
+| **Cobertura temporal** | 178 meses (enero 2012 – octubre 2026) |
+| **Distritos judiciales** | 38 (Lima 10.35M, Lambayeque 3.80M, Arequipa 3.64M) |
+| **Especialidades** | 6 (Familia 22.26M, Penal 15.89M) |
+| **Series temporales** | 4,239 al agrupar categorías; 2,894 con movimiento real |
+| **Peso del archivo** | ~45 MB en CSV |
 
 ## 4. Línea base (CP2)
 > Modelo preentrenado elegido (enlace en Hugging Face u otro), cómo se evaluó sin ajuste y resultados.
