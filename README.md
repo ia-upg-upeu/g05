@@ -66,7 +66,8 @@ Los datos completos no se incluyen en el repositorio debido a su tamaño y a las
 
 
 ## 4. Línea base (CP2)
-> Modelo preentrenado elegido (enlace en Hugging Face u otro), cómo se evaluó sin ajuste y resultados.
+**Evaluación sin ajuste (zero-shot)** <br>
+El modelo se evaluó en modo zero-shot sobre las particiones de validación (2025) y prueba ciega (ene-oct 2026) sin fine-tuning, alimentándolo únicamente con el contexto histórico de entrenamiento (ene-2012 a dic-2024). Se comparó contra la línea base Seasonal Naive (t-12): para cada mes del horizonte, se predice el valor observado en el mismo mes del año anterior.
 
 | Modelo | Métrica 1 | Métrica 2 | Observaciones |
 |---|---|---|---|
