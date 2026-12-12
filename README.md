@@ -118,50 +118,8 @@ El sistema implementa un flujo **Agente + RAG con herramientas deterministas**, 
 <img width="1100" height="500" alt="image" src="https://github.com/ia-upg-upeu/g05/blob/main/docs/flujo_v2.jpeg" />
 
 Principio de diseño clave: las cifras viajan por el camino determinista (Pandas sobre PRED_STORE.pkl), nunca por un modelo generativo. La capa de redacción ensambla el texto sobre un contexto ya verificado. Esta separación entre cálculo y redacción es el núcleo del diseño y lo que hace al sistema auditable ante un jurado o un auditor del Poder Judicial.
-📁 Estructura del repositorio carga_procesal_ai — módulos del agente RAG
+### Estructura del repositorio.
 
-carga_procesal_ai/
-├── app.py                      # Launcher: streamlit run app.py
-├── requirements.txt            # Dependencias con versiones
-├── .env.example                # Plantilla de variables
-├── README.md                   # Instrucciones de instalación y ejecución
-├── data/
-│   ├── raw/Data_Carga_Procesal.csv
-│   ├── 🟡 processed/           # Artefactos pickle (series, predicciones)
-│   └── 🟢 corpus_pj/           # Directivas PJ (PDF/TXT) → fuente del RAG
-├── src/
-│   ├── __init__.py
-│   ├── config.py               # Settings + dataclass + .env
-│   ├── ingestion.py            # Carga, saneo, construcción de series
-│   ├── partition.py            # Train/val/test sin fuga
-│   ├── 🟡 models/
-│   │   ├── __init__.py
-│   │   ├── baselines.py        # Seasonal Naive, ETS, ARIMA
-│   │   ├── 🟡 chronos.py       # ChronosForecaster (zero-shot + FT)
-│   │   └── reconciliation.py   # Bottom-up, top-down, MinT
-│   ├── evaluation/
-│   │   ├── __init__.py
-│   │   ├── metrics.py          # WAPE, MASE, WQL, CRPS, Cob80
-│   │   └── plots.py            # Gráficos reutilizables
-│   ├── 🟢 rag/
-│   │   ├── __init__.py
-│   │   ├── 🟢 corpus.py        # Corpus normativo + búsqueda por keywords
-│   │   └── 🟢 agent.py         # Agente determinista (no alucina cifras)
-│   └── app/
-│       ├── __init__.py
-│       ├── components.py       # Widgets Streamlit reutilizables
-│       └── pages/
-│           ├── 1_Dashboard.py
-│           ├── 🟢 2_Asistente.py   # Interfaz del agente RAG
-│           ├── 3_Evaluacion.py
-│           └── 4_Configuracion.py
-├── scripts/
-│   ├── 🟡 train.py             # CLI fine-tuning (no en Streamlit)
-│   └── 🟢 index_corpus.py      # CLI construcción índice FAISS
-└── tests/
-    ├── test_ingestion.py
-    ├── test_partition.py
-    └── test_metrics.py
 ### 6.2 Componentes implementados
 
 | Componente | Módulo / archivo | Rol | Capa de implementación |
@@ -208,6 +166,7 @@ El asistente prioriza un **esquema determinista con herramientas sobre datos rea
 3. **Reproducibilidad.** La misma pregunta produce la misma respuesta, requisito esencial para auditorías y decisiones presupuestales sujetas a control.
 
 Esta arquitectura (herramientas deterministas + LLM como redactor opcional) es la recomendada en dominios de alto riesgo como el judicial, financiero o médico. El artículo base de Chronos (Ansari et al., 2024) no aborda el componente de lenguaje natural. su alcance es el pronóstico probabilístico, por lo que la capa conversacional es una contribución propia del proyecto, diseñada para no comprometer la integridad numérica del motor.
+
 
 ## 7. Resultados, riesgos y limitaciones (Final)
 > Resultados finales, análisis de errores, riesgos éticos y de seguridad (privacidad, alucinaciones, sesgos) y limitaciones.
