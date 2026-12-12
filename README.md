@@ -37,7 +37,7 @@ Mediante la evaluación de la precisión de los pronósticos utilizando MAE, RMS
 A continuación se muestra el flujo de funcionamiento del asistente:
 
 <p align="center">
-  <img src="docs/flujo.jpeg" alt="Flujo de Arquitectura" width="550px">
+  <img src="docs/flujo.jpeg" alt="Flujo de Arquitectura" width="350px">
 </p>
 
 ## 2. Artículo científico base (CP1 · validado por el profesor)
