@@ -133,8 +133,8 @@ Principio de diseño clave: las cifras viajan por el camino determinista (Pandas
 | **Capa de redacción** | `generate_report()` en `src/rag/agent.py` | Ensambla la respuesta sobre el contexto estructurado | Plantillas deterministas + conector LLM |
 | **Motor de pronóstico** | `src/models/chronos.py` + `PRED_STORE.pkl` | Chronos-T5-Small fine-tuned (46M params) | Hugging Face `chronos` |
 | **Conector generativo** | `src/rag/agent.py` | Interfaz para Qwen2.5-7B-Instruct / Llama-3.1-8B vía Groq API | API + transformers |
-En la tabla se observa cada componente está implementado y en ejecución dentro de la app. La capa generativa admite dos modos de operación —plantillas deterministas (modo por defecto, garantiza trazabilidad) y conector LLM (modo enriquecido, para redacción natural)— conmutables por configuración en src/config.py (LLM_PROVIDER: groq | local). El sistema no depende del LLM para ninguna cifra; el LLM solo mejora la fluidez del texto.
 
+En la tabla se observa cada componente está implementado y en ejecución dentro de la app. La capa generativa admite dos modos de operación —plantillas deterministas (modo por defecto, garantiza trazabilidad) y conector LLM (modo enriquecido, para redacción natural)— conmutables por configuración en src/config.py (LLM_PROVIDER: groq | local). El sistema no depende del LLM para ninguna cifra; el LLM solo mejora la fluidez del texto.
 
 
 
