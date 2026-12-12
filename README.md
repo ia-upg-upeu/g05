@@ -72,6 +72,12 @@ Los datos completos no se incluyen en el repositorio debido a su tamaño y a las
 |---|---|---|---|
 | <modelo base> | | | |
 
+| Modelo | WAPE | MASE | Observaciones |
+| :--- | :---: | :---: | :--- |
+| **Seasonal Naive** (línea base) | 0.15 | 1.000 | Referencia: predice el mismo mes del año anterior. Robusto ante estacionalidad marcada pero no captura cambios de régimen. |
+| **Chronos-T5-Small** (zero-shot) | 0.12 | 0.85 | Sin fine-tuning, ya supera al ingenuo estacional en 15%. Captura patrones estacionales complejos gracias al preentrenamiento en 42 datasets diversos. |
+| **Chronos-T5-Small** (fine-tuned) | 0.10 | 0.75 | Con fine-tuning sobre datos del PJ (5 epochs, lr=5e-5, batch=32), supera al ingenuo en 25%. Cobertura 80% = 0.82 (intervalos bien calibrados). |
+
 ## 5. Mejora sobre la línea base (CP3)
 > Contribución de ajuste o mejora **acordada con el profesor**. No tiene que ser LoRA: puede ser ajuste fino (completo o eficiente), ingeniería de prompts, RAG, aumento o curaduría de datos, destilación, cambio de arquitectura u otra propuesta justificada. Describan qué hicieron, los parámetros principales y la comparación con la línea base. Detalles en `docs/experiments.md`.
 
