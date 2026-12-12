@@ -118,6 +118,12 @@ El **Seasonal Naive** (repetir el mismo mes del año anterior) es una línea bas
 > Arquitectura (diagrama), componentes, herramientas del agente, fuente de documentos del RAG y ejemplos de uso.
 ### 6.1 Arquitectura del sistema (diagrama de flujo)
 El sistema implementa un flujo **Agente + RAG con herramientas deterministas**, una arquitectura deliberada para el dominio judicial, donde la integridad de las cifras es innegociable. La arquitectura, reflejada en la estructura del repositorio (`src/rag/`, `src/app/pages/`, `scripts/`), es la siguiente:
+### Mejoras aplicadas respecto al gráfico original
+* **Renderizado vectorial nativo:** Al usar el bloque ` ```mermaid `, GitHub dibuja cajas con bordes redondeados, flechas limpias y soporte automático para zoom en navegador y móvil.
+* **Agrupación visual de la bifurcación:** Se encerraron **Herramientas del Agente** y **Recuperador RAG** dentro de un subgrafo (`Ejecución en Paralelo`) para dejar claro que ambos se ejecutan simultáneamente antes de fusionarse en el **Contexto Unificado**[cite: 10].
+* **Codificación por colores:** Cada etapa (entrada, orquestación, extracción determinista, búsqueda semántica, fusión y redacción LLM) tiene un color distintivo que facilita su lectura rápida en documentación técnica.
+
+¿Quieres que prepare también el archivo `README.md` completo uniendo todas las secciones que armamos en esta conversación?
 
 ```
 usuario → app/ → recuperador (RAG) → LLM/VLM → respuesta
