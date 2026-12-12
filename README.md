@@ -117,6 +117,7 @@ El **Seasonal Naive** (repetir el mismo mes del año anterior) es una línea bas
 ### 6.1 Arquitectura del sistema (diagrama de flujo)
 El sistema implementa un flujo **Agente + RAG con herramientas deterministas**, una arquitectura deliberada para el dominio judicial, donde la integridad de las cifras es innegociable. La arquitectura, reflejada en la estructura del repositorio (`src/rag/`, `src/app/pages/`, `scripts/`), es la siguiente:
 <img width="1100" height="500" alt="image" src="https://github.com/ia-upg-upeu/g05/blob/main/docs/flujo_v2.jpeg" />
+Principio de diseño clave: las cifras viajan por el camino determinista (Pandas sobre PRED_STORE.pkl), nunca por un modelo generativo. La capa de redacción ensambla el texto sobre un contexto ya verificado. Esta separación entre cálculo y redacción es el núcleo del diseño y lo que hace al sistema auditable ante un jurado o un auditor del Poder Judicial.
 
 
 ```
