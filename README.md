@@ -209,6 +209,32 @@ El fine-tuning se realizó sobre la serie agregada TOTAL; la reconciliación jer
 git clone <repo-url>
 cd carga_procesal_ai
 
+# 2. Crear y activar entorno virtual
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+
+# 3. Instalar dependencias
+pip install -r requirements.txt
+
+# 4. Configurar variables de entorno
+copy .env.example .env
+# IMPORTANTE: editar .env y poner la ruta real del CSV
+# DATA_RAW_PATH=C:\proyecto\carga_procesal_ai\data\raw\Data_Carga_Procesal.csv
+
+# 5. Verificar que el CSV existe en la ruta del .env
+dir data\raw\Data_Carga_Procesal.csv
+
+# 6. Entrenar el modelo (fine-tuning de Chronos-T5-Small)
+#    Esto genera los pesos en models/chronos_t5_small_ft
+py -m scripts.train
+
+# 7. PASO CRÍTICO: Generar artefactos pickle para la app
+#    Esto genera data/processed/SERIES.pkl, PART.pkl, PRED_STORE.pkl, results.pkl
+py -m scripts.save_artifacts
+
+# 8. Levantar la aplicación Streamlit
+streamlit run app.py
+
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env        # completar las variables (nunca subir .env)
