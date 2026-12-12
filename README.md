@@ -137,16 +137,14 @@ En la tabla se observa cada componente está implementado y en ejecución dentro
 ### 6.3 Herramientas del agente (tool use) <br>
 El agente expone tres herramientas deterministas que el orquestador invoca antes de generar la respuesta. Ninguna cifra que llega al usuario proviene de un modelo generativo:
 ### Herramienta 1 - consultar_carga(distrito, horizonte)
-
 Consulta el motor de pronóstico sobre `PRED_STORE[("Chronos-T5 Fine-Tuned", horizonte)]["median"][distrito]` y `["quantiles"][distrito]`. Retorna: carga histórica media, pronóstico mediana, total proyectado, tendencia (creciente/decreciente) e intervalo 80% (P10-P90) del último mes. **Garantía:** las cifras se leen directamente del artefacto pickle generado por el pipeline de entrenamiento; el modelo de lenguaje no participa en su cálculo.
 
-### Herramienta 2 — `buscar_normativa(query)`
-
+### Herramienta 2 - buscar_normativa(query)
 Recibe la pregunta en lenguaje natural y recupera del corpus las directivas aplicables. El retriever opera en dos niveles: (a) un primer filtro rápido por categorías de palabras clave (`presupuest`, `carga`, `vacacion`, `trimestr`, `coheren`, `crecim`, `medida`), y (b) la recuperación vectorial vía embeddings **BAAI/bge-m3** + **FAISS** sobre `data/corpus_pj/`, con umbral de similitud 0.75. Si ningún documento supera el umbral, el sistema responde *"No encuentro información suficiente en el corpus"* en lugar de inventar. Esta política de abstención es parte del diseño, no una carencia.
 
-### Herramienta 3 — `generate_report(prompt, contexto)`
-
+### Herramienta 3 - generate_report(prompt, contexto)
 Clasifica la pregunta por intención y ensambla la respuesta combinando las cifras de la herramienta 1 con la normativa de la herramienta 2. Opera con plantillas deterministas por defecto (misma pregunta → misma respuesta, requisito de auditabilidad) y puede delegar la redacción final al conector LLM cuando se activa `LLM_PROVIDER=groq`, siempre sobre el mismo contexto estructurado ya verificado.
+
 ## 7. Resultados, riesgos y limitaciones (Final)
 > Resultados finales, análisis de errores, riesgos éticos y de seguridad (privacidad, alucinaciones, sesgos) y limitaciones.
 
