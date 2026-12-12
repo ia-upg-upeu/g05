@@ -93,6 +93,19 @@ El **Seasonal Naive** (repetir el mismo mes del año anterior) es una línea bas
 **Justificación:** El modelo preentrenado Chronos-T5-Small fue entrenado sobre 28 datasets públicos de dominios como energía, transporte, retail y salud, pero nunca vio series judiciales peruanas. Aunque su desempeño zero-shot ya supera al Seasonal Naive en algunos benchmarks del artículo base, se hipotetizó que un ajuste fino sobre los 156 meses de entrenamiento (ene-2012 a dic-2024) permitiría al modelo capturar patrones estacionales específicos del dominio judicial, como la caída de producción en febrero por vacaciones judiciales (Resolución N° 123-2024-PJ) y los picos de cierre de año (nov-dic). El fine-tuning se realizó con hiperparámetros conservadores (5 epochs, learning rate 5e-5, batch size 32, mínimo 24 meses de contexto pasado, warmup del 10%) para evitar sobreajuste, y se validó mediante early stopping sobre la partición de validación 2025. La evaluación final se ejecutó sobre la prueba ciega de enero a octubre de 2026 (10 meses nunca vistos durante el ajuste).
 
 ### Parámetros principales del fine-tuning:
+| Hiperparámetro | Valor |
+| :--- | :--- |
+| **Modelo base** | `amazon/chronos-t5-small` (46M params, Apache 2.0) |
+| **Epochs** | 5 |
+| **Learning rate** | 5e-5 (AdamW) |
+| **Batch size** | 32 ventanas |
+| **Contexto mínimo** | 24 meses |
+| **Warmup** | 10% de los pasos totales |
+| **Ventanas de entrenamiento** | 132 (serie TOTAL, train 2012-2024) |
+| **Optimizador** | AdamW con weight decay 0.01 |
+| **Partición train** | ene-2012 → dic-2024 (156 meses) |
+| **Partición val** | ene-2025 → dic-2025 (12 meses) |
+| **Partición test** | ene-2026 → oct-2026 (10 meses, prueba ciega) |
 
 | Modelo / versión | Métrica 1 | Métrica 2 | Δ vs. línea base |
 |---|---|---|---|
