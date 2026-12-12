@@ -32,6 +32,14 @@ Mediante la evaluación de la precisión de los pronósticos utilizando MAE, RMS
 <img width="309" height="27" alt="image" src="https://github.com/user-attachments/assets/f02adaa2-399b-4f89-ba74-046346690669" />
  |  |
 
+ # Arquitectura del Sistema
+
+A continuación se muestra el flujo de funcionamiento del asistente:
+
+<p align="center">
+  <img src="docs/flujo.jpeg" alt="Flujo de Arquitectura" width="550px">
+</p>
+
 ## 2. Artículo científico base (CP1 · validado por el profesor)
 > Referencia completa, enlace (DOI/arXiv) y, en 3–5 líneas, qué propone el artículo y qué parte se usará en el proyecto.
 
