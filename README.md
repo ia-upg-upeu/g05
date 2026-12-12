@@ -148,6 +148,13 @@ Clasifica la pregunta por intención y ensambla la respuesta combinando las cifr
 ### 6.4 Fuente de documentos del RAG
 El corpus normativo se almacena en data/corpus_pj/ (formato PDF/TXT) y se indexa con el script scripts/index_corpus.py usando embeddings **BAAI/bge-m3** y buscador **FAISS**. Las directivas cubiertas son las vigentes del Poder Judicial del Perú relevantes para la gestión de carga y presupuesto:
 
+| Documento | Contenido clave |
+| :--- | :--- |
+| **Directiva N° 001-2024-PJ/CG** | Coherencia jerárquica: la suma de especialidades debe coincidir con el total distrital |
+| **Lineamiento PPR-2025 (Programa 0054)** | Asignación presupuestal según volumen de carga pendiente; presupuesto transitorio para distritos con crecimiento >10% anual |
+| **Resolución Administrativa N° 123-2024-PJ** | Vacaciones judiciales de febrero reducen producción ~40%; picos de cierre de año (nov-dic) incrementan ingresos ~25% |
+| **Acuerdo de Sala Plena N° 15-2023** | Meta institucional: reducir carga pendiente 15% al cierre de cada año fiscal; mesas de trabajo por especialidad |
+
 ## 7. Resultados, riesgos y limitaciones (Final)
 > Resultados finales, análisis de errores, riesgos éticos y de seguridad (privacidad, alucinaciones, sesgos) y limitaciones.
 
