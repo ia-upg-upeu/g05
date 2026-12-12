@@ -118,12 +118,42 @@ El **Seasonal Naive** (repetir el mismo mes del año anterior) es una línea bas
 > Arquitectura (diagrama), componentes, herramientas del agente, fuente de documentos del RAG y ejemplos de uso.
 ### 6.1 Arquitectura del sistema (diagrama de flujo)
 El sistema implementa un flujo **Agente + RAG con herramientas deterministas**, una arquitectura deliberada para el dominio judicial, donde la integridad de las cifras es innegociable. La arquitectura, reflejada en la estructura del repositorio (`src/rag/`, `src/app/pages/`, `scripts/`), es la siguiente:
-### Mejoras aplicadas respecto al gráfico original
-* **Renderizado vectorial nativo:** Al usar el bloque ` ```mermaid `, GitHub dibuja cajas con bordes redondeados, flechas limpias y soporte automático para zoom en navegador y móvil.
-* **Agrupación visual de la bifurcación:** Se encerraron **Herramientas del Agente** y **Recuperador RAG** dentro de un subgrafo (`Ejecución en Paralelo`) para dejar claro que ambos se ejecutan simultáneamente antes de fusionarse en el **Contexto Unificado**[cite: 10].
-* **Codificación por colores:** Cada etapa (entrada, orquestación, extracción determinista, búsqueda semántica, fusión y redacción LLM) tiene un color distintivo que facilita su lectura rápida en documentación técnica.
+```mermaid
+flowchart TD
+    U(["👤 **USUARIO (Streamlit)**<br/>Pregunta en lenguaje natural (español)<br/><i>Ej: '¿Cuánto crecerá la carga en Lima el próximo trimestre?'</i>"])
+    
+    O["⚙️ **APP / ORQUESTADOR**<br/><code>pages/2_Asistente.py</code><br/>Recibe pregunta + filtros (distrito, horizonte)"]
 
-¿Quieres que prepare también el archivo `README.md` completo uniendo todas las secciones que armamos en esta conversación?
+    subgraph P ["Ejecución en Paralelo (Herramientas Deterministas + RAG)"]
+        direction LR
+        H["📊 **HERRAMIENTAS DEL AGENTE (Pandas)**<br/><code>consultar_carga()</code><br/>• Lee <code>PRED_STORE</code><br/>• Cifras REALES (mediana, total, intervalo P10–P90)"]
+        R["📚 **RECUPERADOR RAG**<br/><code>buscar_normativa()</code><br/>• Corpus PJ (directivas)<br/>• Retrieval por keywords y retorno doc + texto<br/>• Índice FAISS + <code>bge-m3</code> (<code>scripts/index_corpus.py</code>)"]
+    end
+
+    C["🔗 **CONTEXTO UNIFICADO**<br/>(Cifras proyectadas + normativa aplicable)"]
+
+    L["✍️ **CAPA DE REDACCIÓN**<br/><code>generate_report()</code><br/>Plantillas sobre contexto estructurado<br/><i>Conector LLM: Groq API / Qwen2.5</i>"]
+
+    F(["✅ **RESPUESTA + CITAS**<br/><code>[Doc: título, Art., Pág.]</code>"])
+
+    U --> O
+    O --> H
+    O --> R
+    H --> C
+    R --> C
+    C --> L
+    L --> F
+
+    style U fill:#1e293b,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
+    style O fill:#0f172a,stroke:#6366f1,stroke-width:2px,color:#f8fafc
+    style P fill:#f8fafc,stroke:#cbd5e1,stroke-width:1px,stroke-dasharray: 5 5,color:#334155
+    style H fill:#eff6ff,stroke:#2563eb,stroke-width:2px,color:#1e3a8a
+    style R fill:#f0fdf4,stroke:#16a34a,stroke-width:2px,color:#14532d
+    style C fill:#fefce8,stroke:#ca8a04,stroke-width:2px,color:#713f12
+    style L fill:#faf5ff,stroke:#9333ea,stroke-width:2px,color:#581c87
+    style F fill:#1e293b,stroke:#10b981,stroke-width:2px,color:#f8fafc
+
+
 
 ```
 usuario → app/ → recuperador (RAG) → LLM/VLM → respuesta
