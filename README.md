@@ -74,9 +74,7 @@ El modelo se evaluó en modo zero-shot sobre las particiones de validación (202
 | **Chronos-T5-Small (Zero-Shot)** - Validación 2025 | 0.7172 | 1.5903 | Sin ajuste, el foundation model no supera al ingenuo en error puntual. WQL = 0.7081 y CRPS ≈ 68,876 son magnitudes absolutas esperadas para series de decenas de miles (sección D del artículo: *"Unlike for MASE, where errors are scaled by a term proportional to the scale of each series, WQL aggregates absolute errors"*). Cob80 = 0.1389: intervalos mal calibrados. |
 | **Chronos-T5-Small (Zero-Shot)** - Prueba ciega 2026 | 0.7626 | 2.0138 | WQL = 0.7551, CRPS ≈ 88,676, Cob80 = 0.1500. El modelo generaliza a 2026 sin ver los datos, pero con error puntual superior al Naive. |
 
-## Observaciones
-
-El **Seasonal Naive** (repetir el mismo mes del año anterior) es una línea base **excepcionalmente fuerte** en este dataset. En la prueba ciega 2026 logra un WAPE de 0.0619 (6.2% de error ponderado) y un MASE de 0.1621, lo que confirma que la carga procesal judicial tiene una estacionalidad anual muy marcada y estable, tal como advierte el informe CP1 (vacaciones de febrero, cierres de nov-dic).
+El Tabla observamos **Seasonal Naive** (repetir el mismo mes del año anterior) es una línea base **excepcionalmente fuerte** en este dataset. En la prueba ciega 2026 logra un WAPE de 0.0619 (6.2% de error ponderado) y un MASE de 0.1621, lo que confirma que la carga procesal judicial tiene una estacionalidad anual muy marcada y estable, tal como advierte el informe CP1 (vacaciones de febrero, cierres de nov-dic).
 
 ## Interpretación de los resultados de Chronos:
 
@@ -134,7 +132,7 @@ Principio de diseño clave: las cifras viajan por el camino determinista (Pandas
 | **Motor de pronóstico** | `src/models/chronos.py` + `PRED_STORE.pkl` | Chronos-T5-Small fine-tuned (46M params) | Hugging Face `chronos` |
 | **Conector generativo** | `src/rag/agent.py` | Interfaz para Qwen2.5-7B-Instruct / Llama-3.1-8B vía Groq API | API + transformers |
 
-En la tabla se observa cada componente está implementado y en ejecución dentro de la app. La capa generativa admite dos modos de operación —plantillas deterministas (modo por defecto, garantiza trazabilidad) y conector LLM (modo enriquecido, para redacción natural)— conmutables por configuración en src/config.py (LLM_PROVIDER: groq | local). El sistema no depende del LLM para ninguna cifra; el LLM solo mejora la fluidez del texto.
+En la tabla se observa cada componente está implementado y en ejecución dentro de la app. La capa generativa admite dos modos de operación plantillas deterministas (modo por defecto, garantiza trazabilidad) y conector LLM (modo enriquecido, para redacción natural)— conmutables por configuración en src/config.py (LLM_PROVIDER: groq | local). El sistema no depende del LLM para ninguna cifra; el LLM solo mejora la fluidez del texto.
 
 
 
