@@ -126,6 +126,9 @@ usuario → app/ → recuperador (RAG) → LLM/VLM → respuesta
                    └→ herramientas del agente
 ```
 
+
+
+
 ## 7. Resultados, riesgos y limitaciones (Final)
 > Resultados finales, análisis de errores, riesgos éticos y de seguridad (privacidad, alucinaciones, sesgos) y limitaciones.
 
