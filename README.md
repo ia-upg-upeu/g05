@@ -145,6 +145,9 @@ Recibe la pregunta en lenguaje natural y recupera del corpus las directivas apli
 ### Herramienta 3 - generate_report(prompt, contexto)
 Clasifica la pregunta por intención y ensambla la respuesta combinando las cifras de la herramienta 1 con la normativa de la herramienta 2. Opera con plantillas deterministas por defecto (misma pregunta → misma respuesta, requisito de auditabilidad) y puede delegar la redacción final al conector LLM cuando se activa `LLM_PROVIDER=groq`, siempre sobre el mismo contexto estructurado ya verificado.
 
+### 6.4 Fuente de documentos del RAG
+El corpus normativo se almacena en data/corpus_pj/ (formato PDF/TXT) y se indexa con el script scripts/index_corpus.py usando embeddings **BAAI/bge-m3** y buscador **FAISS**. Las directivas cubiertas son las vigentes del Poder Judicial del Perú relevantes para la gestión de carga y presupuesto:
+
 ## 7. Resultados, riesgos y limitaciones (Final)
 > Resultados finales, análisis de errores, riesgos éticos y de seguridad (privacidad, alucinaciones, sesgos) y limitaciones.
 
