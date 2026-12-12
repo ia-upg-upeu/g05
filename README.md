@@ -69,10 +69,6 @@ Los datos completos no se incluyen en el repositorio debido a su tamaño y a las
 **Evaluación sin ajuste (zero-shot)** <br>
 El modelo se evaluó en modo zero-shot sobre las particiones de validación (2025) y prueba ciega (ene-oct 2026) sin fine-tuning, alimentándolo únicamente con el contexto histórico de entrenamiento (ene-2012 a dic-2024). Se comparó contra la línea base Seasonal Naive (t-12): para cada mes del horizonte, se predice el valor observado en el mismo mes del año anterior.
 
-| Modelo | Métrica 1 | Métrica 2 | Observaciones |
-|---|---|---|---|
-| <modelo base> | | | |
-
 | Modelo | Métrica 1 (WAPE) | Métrica 2 (MASE) | Observaciones |
 | :--- | :---: | :---: | :--- |
 | **Seasonal Naive (t-12)** - Validación 2025 | 0.1999 | 0.4339 | Línea base determinista. El MASE < 1 en validación revela que 2025 es un año atípico frente al histórico 2012–2024 (recuperación post-pandemia, reforma procesal), lo que constituye un hallazgo del dominio, no un error de cálculo. |
