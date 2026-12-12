@@ -204,6 +204,11 @@ La caída de la cobertura 80% de 0.83 en validación a 0.13 en prueba es una ano
 El fine-tuning se realizó sobre la serie agregada TOTAL; la reconciliación jerárquica completa entre los 38 distritos y 6 especialidades se activará en CP2. El corpus RAG actual contiene 4 directivas simuladas; en CP4 se indexará el corpus completo del Poder Judicial del Perú con FAISS y embeddings BAAI/bge-m3. Las respuestas del asistente son deterministas basadas en reglas; en producción se integrará Qwen2.5-7B-Instruct local o Llama-3.1-8B vía Groq API para respuestas más naturales, manteniendo el principio de que el LLM solo redacta sobre cifras verificadas. El modelo no incluye covariables exógenas (calendario de feriados, cambios de jueces, reformas legislativas), que el artículo identifica como una limitación en la sección 6.1. Finalmente, el sistema no está conectado en vivo al Sistema Integrado Judicial (SIJ) del Poder Judicial, por lo que las proyecciones se generan sobre datos históricos congelados hasta octubre 2026, y su despliegue en servidores institucionales queda fuera del alcance de este curso.
 ## 8. Cómo ejecutar
 ```bash
+# Pronóstico Jerárquico de la Carga Procesal y Asistente de Consulta para la Gestión Presupuestal Judicial.
+# 1. Clonar el repositorio
+git clone <repo-url>
+cd carga_procesal_ai
+
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env        # completar las variables (nunca subir .env)
