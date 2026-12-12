@@ -119,7 +119,7 @@ El sistema implementa un flujo **Agente + RAG con herramientas deterministas**, 
 
 Principio de diseño clave: las cifras viajan por el camino determinista (Pandas sobre PRED_STORE.pkl), nunca por un modelo generativo. La capa de redacción ensambla el texto sobre un contexto ya verificado. Esta separación entre cálculo y redacción es el núcleo del diseño y lo que hace al sistema auditable ante un jurado o un auditor del Poder Judicial.
 ### Estructura del repositorio.
-
+<img width="500" height="700" alt="image" src="https://github.com/ia-upg-upeu/g05/blob/main/docs/repositorio.jpg" />
 ### 6.2 Componentes implementados
 
 | Componente | Módulo / archivo | Rol | Capa de implementación |
