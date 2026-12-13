@@ -270,8 +270,8 @@ El proyecto cumple con las licencias de todos los componentes externos: los mode
 ## 11. Bitácora de entregas
 | Entrega | PR | Tag | Fecha |
 |---|---|---|---|
-| CP1 | #  Definición | `cp1` |06/12/26 |
-| CP2 | | `cp2` | |
-| CP3 | | `cp3` | |
-| CP4 | | `cp4` | |
-| Final | | `final` | |
+| CP1 | Definición | `cp1` |06/12/26 |
+| CP2 | Datos y línea base | `cp2` |13/12/26|
+| CP3 | Modelo ajustado| `cp3` |27/12/26 |
+| CP4 | Aplicación integrada| `cp4` |03/01/27|
+| Final |Presentación final | `final` |09/01/27 |
