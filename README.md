@@ -245,7 +245,6 @@ Esta sección detalla los modelos, bibliotecas, código de terceros y datos util
 | **Patricia Padilla Vento** | Interfaz Streamlit (4 páginas), agente RAG determinista, corpus normativo y documentación |
 
 ### 10.2 Modelos utilizados
-### 10.2 Modelos utilizados
 
 | Modelo | Fuente | Licencia | Uso en el proyecto |
 | :--- | :--- | :--- | :--- |
