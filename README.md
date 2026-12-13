@@ -233,7 +233,6 @@ streamlit run app.py
 - PDF: `docs/report/final-report.pdf`
 
 ## 10. Créditos y licencias
-> Modelos, bibliotecas, código de terceros y datos usados, con su licencia. Indiquen claramente qué desarrolló el grupo.
 
 Esta sección detalla los modelos, bibliotecas, código de terceros y datos utilizados en el proyecto, indicando la licencia de cada uno y especificando con claridad qué fue desarrollado por el equipo y qué proviene de fuentes externas.
 ### 10.1 Integrantes del grupo
