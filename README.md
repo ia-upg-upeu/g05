@@ -66,7 +66,7 @@ Los datos completos no se incluyen en el repositorio debido a su tamaño y a las
 **Evaluación sin ajuste (zero-shot)** <br>
 El modelo se evaluó en modo zero-shot sobre las particiones de validación (2025) y prueba ciega (ene-oct 2026) sin fine-tuning, alimentándolo únicamente con el contexto histórico de entrenamiento (ene-2012 a dic-2024). Se comparó contra la línea base Seasonal Naive (t-12): para cada mes del horizonte, se predice el valor observado en el mismo mes del año anterior.
 
-| Modelo | Métrica 1 (WAPE) | Métrica 2 (MASE) | Observaciones |
+| Modelo | WAPE | MASE | Observaciones |
 | :--- | :---: | :---: | :--- |
 | **Seasonal Naive (t-12)** - Validación 2025 | 0.1999 | 0.4339 | Línea base determinista. El MASE < 1 en validación revela que 2025 es un año atípico frente al histórico 2012–2024 (recuperación post-pandemia, reforma procesal), lo que constituye un hallazgo del dominio, no un error de cálculo. |
 | **Seasonal Naive (t-12)** — Prueba ciega ene–oct 2026 | 0.0619 | 0.1621 | En prueba el MASE es aún menor, confirmando que 2026 recupera la estacionalidad del train. Es una línea base muy fuerte: la carga judicial tiene estacionalidad anual estable. |
@@ -104,7 +104,7 @@ El Tabla observamos **Seasonal Naive** (repetir el mismo mes del año anterior) 
 
 ### Comparación con la línea base
 
-| Modelo / versión | Métrica 1 (WAPE) | Métrica 2 (MASE) | Δ vs. línea base |
+| Modelo / versión | WAPE | MASE | Δ vs. línea base |
 | :--- | :---: | :---: | :--- |
 | **Línea base** (Seasonal Naive, Prueba 2026) | 0.0619 | 0.1621 | — (referencia) |
 | **Con la mejora** (Chronos-T5 Fine-Tuned, Prueba 2026) | 0.6546 | 1.7153 | WAPE +959% · MASE +959% respecto al Naive en error puntual. Pero **−14.2% de WAPE y −14.8% de MASE respecto al propio Zero-Shot**, replicando el hallazgo  del artículo: el fine-tuning mejora significativamente el desempeño agregado. |
