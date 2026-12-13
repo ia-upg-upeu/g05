@@ -264,6 +264,10 @@ El equipo desarrolló desde cero los siguientes componentes, adaptándolos al do
 4. **Agente RAG determinista:** Orquestador con herramientas Pandas (`consultar_carga`) y recuperador normativo (`buscar_normativa`) que garantiza cero alucinación de cifras.
 5. **Interfaz de usuario:** Aplicación web en Streamlit con 4 módulos (Dashboard, Asistente, Evaluación y Configuración).
 
+### 10.7 Declaración de cumplimiento
+
+El proyecto cumple con las licencias de todos los componentes externos: los modelos de Amazon (Apache 2.0), Hugging Face (Apache 2.0), BAAI (MIT) y las bibliotecas de Python (BSD/MIT/Apache) permiten uso académico y modificación con atribución. El uso de datos del Poder Judicial del Perú se limita a información estadística agregada de dominio público, sin datos personales. El modelo Llama 3.1, de ser usado en CP4 vía Groq API, se empleará conforme a la Meta Community License y los términos de servicio de Groq.
+
 ## 11. Bitácora de entregas
 | Entrega | PR | Tag | Fecha |
 |---|---|---|---|
