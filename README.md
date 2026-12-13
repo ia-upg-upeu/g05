@@ -252,9 +252,8 @@ Esta sección detalla los modelos, bibliotecas, código de terceros y datos util
 | **Chronos-T5-Small** (46M parámetros) | Ansari et al. (2024), *Chronos: Learning the Language of Time Series*, TMLR. `https://huggingface.co/amazon/chronos-t5-small` | Apache 2.0 | Motor de pronóstico probabilístico en modo zero-shot y fine-tuned [completar] |
 | **Chronos-T5** (Mini/Base/Large) | Mismo artículo y repositorio `https://github.com/amazon-science/chronos-forecasting` | Apache 2.0 | Referencia para análisis de tamaño de modelo (no usado en entrega final) [completar] |
 | **BAAI/bge-m3** | BAAI. `https://huggingface.co/BAAI/bge-m3` | MIT | Embeddings para índice vectorial (plan CP4) [completar] |
-| **Qwen2.5-7B-Instruct** | Alibaba Qwen. `https://huggingface.co/Qwen/Qwen2.5-7B-Instruct` | Apache 2.0 | Capa de redacción / conversacional (plan CP4) [completar] |
-| **Llama 3.1-8B-Instruct** | Meta. `https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct` | Meta Community License (uso restringido) | Alternativa vía Groq API (plan CP4) [completar] |
-| **T5 (Raffel et al., 2020)** | Google. `https://huggingface.co/google-t5` | Apache 2.0 | Arquitectura base de Chronos (no entrenada por el grupo) [completar] |
+| **Qwen2.5-7B-Instruct** | Alibaba Qwen. `https://huggingface.co/Qwen/Qwen2.5-7B-Instruct` | Apache 2.0 | Capa de redacción / conversacional (plan CP4) |
+| **T5 (Raffel et al., 2020)** | Google. `https://huggingface.co/google-t5` | Apache 2.0 | Arquitectura base de Chronos (no entrenada por el grupo) |
 
 
 ## 11. Bitácora de entregas
