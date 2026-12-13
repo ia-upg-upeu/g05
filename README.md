@@ -234,6 +234,14 @@ streamlit run app.py
 
 ## 10. Créditos y licencias
 > Modelos, bibliotecas, código de terceros y datos usados, con su licencia. Indiquen claramente qué desarrolló el grupo.
+### 10.1 Integrantes del grupo
+
+| Integrante | Rol principal |
+| :--- | :--- |
+| **Jorge Luis Padilla Vento** | Pipeline de datos (ingestión, partición sin fuga), motor de pronóstico Chronos-T5 y fine-tuning |
+| **Andrés Marcelo Yauricasa Céspedes** | Reconciliación jerárquica (bottom-up/MinT), métricas de evaluación (WAPE, MASE, WQL, CRPS, Cob80) y tests |
+| **Patricia Padilla Vento** | Interfaz Streamlit (4 páginas), agente RAG determinista, corpus normativo y documentación |
+
 Esta sección detalla los modelos, bibliotecas, código de terceros y datos utilizados en el proyecto, indicando la licencia de cada uno y especificando con claridad qué fue desarrollado por el equipo y qué proviene de fuentes externas.
 
 ## 11. Bitácora de entregas
