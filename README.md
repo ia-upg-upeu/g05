@@ -69,7 +69,7 @@ El modelo se evaluó en modo zero-shot sobre las particiones de validación (202
 | Modelo | WAPE | MASE | Observaciones |
 | :--- | :---: | :---: | :--- |
 | **Seasonal Naive (t-12)** - Validación 2025 | 0.1999 | 0.4339 | Línea base determinista. El MASE < 1 en validación revela que 2025 es un año atípico frente al histórico 2012–2024 (recuperación post-pandemia, reforma procesal), lo que constituye un hallazgo del dominio, no un error de cálculo. |
-| **Seasonal Naive (t-12)** — Prueba ciega ene–oct 2026 | 0.0619 | 0.1621 | En prueba el MASE es aún menor, confirmando que 2026 recupera la estacionalidad del train. Es una línea base muy fuerte: la carga judicial tiene estacionalidad anual estable. |
+| **Seasonal Naive (t-12)** - Prueba ciega ene–oct 2026 | 0.0619 | 0.1621 | En prueba el MASE es aún menor, confirmando que 2026 recupera la estacionalidad del train. Es una línea base muy fuerte: la carga judicial tiene estacionalidad anual estable. |
 | **Chronos-T5-Small (Zero-Shot)** - Validación 2025 | 0.7172 | 1.5903 | Sin ajuste, el foundation model no supera al ingenuo en error puntual. WQL = 0.7081 y CRPS ≈ 68,876 son magnitudes absolutas esperadas para series de decenas de miles (sección D del artículo: *"Unlike for MASE, where errors are scaled by a term proportional to the scale of each series, WQL aggregates absolute errors"*). Cob80 = 0.1389: intervalos mal calibrados. |
 | **Chronos-T5-Small (Zero-Shot)** - Prueba ciega 2026 | 0.7626 | 2.0138 | WQL = 0.7551, CRPS ≈ 88,676, Cob80 = 0.1500. El modelo generaliza a 2026 sin ver los datos, pero con error puntual superior al Naive. |
 
