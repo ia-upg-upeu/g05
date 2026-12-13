@@ -254,6 +254,15 @@ Esta sección detalla los modelos, bibliotecas, código de terceros y datos util
 | **Qwen2.5-7B-Instruct** | Alibaba Qwen. `https://huggingface.co/Qwen/Qwen2.5-7B-Instruct` | Apache 2.0 | Capa de redacción / conversacional (plan CP4) |
 | **T5 (Raffel et al., 2020)** | Google. `https://huggingface.co/google-t5` | Apache 2.0 | Arquitectura base de Chronos (no entrenada por el grupo) |
 
+### 10.3 Contribución propia del grupo
+
+El equipo desarrolló desde cero los siguientes componentes, adaptándolos al dominio de la gestión presupuestal judicial peruana:
+
+1. **Pipeline de datos:** Ingestión, saneo del CSV y partición cronológica estricta (train/val/test) con validación anti-fuga de datos.
+2. **Motor de pronóstico:** Wrapper de Chronos-T5, rutina de *fine-tuning* (5 epochs, lr=5e-5) y generación de artefactos de predicción probabilística.
+3. **Reconciliación jerárquica:** Implementación de métodos *bottom-up* y *MinT* para garantizar la coherencia entre especialidades y distritos.
+4. **Agente RAG determinista:** Orquestador con herramientas Pandas (`consultar_carga`) y recuperador normativo (`buscar_normativa`) que garantiza cero alucinación de cifras.
+5. **Interfaz de usuario:** Aplicación web en Streamlit con 4 módulos (Dashboard, Asistente, Evaluación y Configuración).
 
 ## 11. Bitácora de entregas
 | Entrega | PR | Tag | Fecha |
