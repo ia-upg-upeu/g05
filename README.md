@@ -234,6 +234,7 @@ streamlit run app.py
 
 ## 10. Créditos y licencias
 > Modelos, bibliotecas, código de terceros y datos usados, con su licencia. Indiquen claramente qué desarrolló el grupo.
+
 Esta sección detalla los modelos, bibliotecas, código de terceros y datos utilizados en el proyecto, indicando la licencia de cada uno y especificando con claridad qué fue desarrollado por el equipo y qué proviene de fuentes externas.
 ### 10.1 Integrantes del grupo
 
@@ -242,6 +243,18 @@ Esta sección detalla los modelos, bibliotecas, código de terceros y datos util
 | **Jorge Luis Padilla Vento** | Pipeline de datos (ingestión, partición sin fuga), motor de pronóstico Chronos-T5 y fine-tuning |
 | **Andrés Marcelo Yauricasa Céspedes** | Reconciliación jerárquica (bottom-up/MinT), métricas de evaluación (WAPE, MASE, WQL, CRPS, Cob80) y tests |
 | **Patricia Padilla Vento** | Interfaz Streamlit (4 páginas), agente RAG determinista, corpus normativo y documentación |
+
+### 10.2 Modelos utilizados
+### 10.2 Modelos utilizados
+
+| Modelo | Fuente | Licencia | Uso en el proyecto |
+| :--- | :--- | :--- | :--- |
+| **Chronos-T5-Small** (46M parámetros) | Ansari et al. (2024), *Chronos: Learning the Language of Time Series*, TMLR. `https://huggingface.co/amazon/chronos-t5-small` | Apache 2.0 | Motor de pronóstico probabilístico en modo zero-shot y fine-tuned [completar] |
+| **Chronos-T5** (Mini/Base/Large) | Mismo artículo y repositorio `https://github.com/amazon-science/chronos-forecasting` | Apache 2.0 | Referencia para análisis de tamaño de modelo (no usado en entrega final) [completar] |
+| **BAAI/bge-m3** | BAAI. `https://huggingface.co/BAAI/bge-m3` | MIT | Embeddings para índice vectorial (plan CP4) [completar] |
+| **Qwen2.5-7B-Instruct** | Alibaba Qwen. `https://huggingface.co/Qwen/Qwen2.5-7B-Instruct` | Apache 2.0 | Capa de redacción / conversacional (plan CP4) [completar] |
+| **Llama 3.1-8B-Instruct** | Meta. `https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct` | Meta Community License (uso restringido) | Alternativa vía Groq API (plan CP4) [completar] |
+| **T5 (Raffel et al., 2020)** | Google. `https://huggingface.co/google-t5` | Apache 2.0 | Arquitectura base de Chronos (no entrenada por el grupo) [completar] |
 
 
 ## 11. Bitácora de entregas
