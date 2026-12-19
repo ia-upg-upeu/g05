@@ -101,6 +101,9 @@ El Tabla observamos **Seasonal Naive** (repetir el mismo mes del año anterior) 
 | **Partición train** | ene-2012 → dic-2024 (156 meses) |
 | **Partición val** | ene-2025 → dic-2025 (12 meses) |
 | **Partición test** | ene-2026 → oct-2026 (10 meses, prueba ciega) |
+| **Métricas de evaluación** | WAPE, MASE, Cob80, WQL, CRPS~ |
+| **Guarda anti-fuga** | assert train.max < val.min < test.min en src/partition.py |
+| **Salida de pesos** | models/chronos_t5_small_ft (config T5 estándar) |
 
 ### Comparación con la línea base
 
