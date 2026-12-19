@@ -110,7 +110,7 @@ El Tabla observamos **Seasonal Naive** (repetir el mismo mes del año anterior) 
 | Modelo / versión | WAPE | MASE | Δ vs. línea base |
 | :--- | :---: | :---: | :--- |
 | **Línea base** (Seasonal Naive, Prueba 2026) | 0.0619 | 0.1621 | — (referencia) |
-| **Con la mejora** (Chronos-T5 Fine-Tuned, Prueba 2026) | 0.5632 | 1.4798 | WAPE +959% · MASE +959% respecto al Naive en error puntual. Pero **−14.2% de WAPE y −14.8% de MASE respecto al propio Zero-Shot**, replicando el hallazgo  del artículo: el fine-tuning mejora significativamente el desempeño agregado. |
+| **Con la mejora** (Chronos-T5 Fine-Tuned, Prueba 2026) | 0.5632 | 1.4798 | WAPE +810% · MASE +813% respecto al Naive en error puntual. **Pero −26.7% de WAPE y −27.8% de MASE respecto al propio Zero-Shot**, replicando el hallazgo del artículo: el fine-tuning mejora significativamente el desempeño agregado. |
 
 ## 6. Aplicación con LLM/VLM: RAG y/o agentes (CP4)
 
