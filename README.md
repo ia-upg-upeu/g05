@@ -91,7 +91,7 @@ El Tabla observamos **Seasonal Naive** (repetir el mismo mes del año anterior) 
 | Hiperparámetro | Valor |
 | :--- | :--- |
 | **Modelo base** | `amazon/chronos-t5-small` (46M params, Apache 2.0) |
-| **Epochs** | 5 |
+| **Epochs** | 10 |
 | **Learning rate** | 5e-5 (AdamW) |
 | **Batch size** | 32 ventanas |
 | **Contexto mínimo** | 24 meses |
