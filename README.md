@@ -1,4 +1,4 @@
-# g5 – Pronóstico Jerárquico de la Carga Procesal y Asistente de Consulta para la Gestión Presupuestal Judicial
+# g5 – Pronóstico Jerárquico de Carga Procesal mediante Fine-Tuning de Chronos-T5 para la Gestión Presupuestal Judicial
 
 > **Plantilla del proyecto aplicado – Inteligencia Artificial (Especialización en Ciencia de Datos, UPeU).**
 > Reemplacen todo lo que está entre `< >` y borren los bloques de instrucciones (las líneas que empiezan con `>`) a medida que completen cada sección.
