@@ -244,7 +244,7 @@ streamlit run app.py
 ```
 
 ## 9. Informe final (Final)
-- Proyecto en Overleaf (enlace de lectura): <https://www.overleaf.com/read/...>
+- Proyecto en Overleaf (enlace de lectura): <[https://www.overleaf.com/read/...](https://www.overleaf.com/project/6b2db31d9cf8847824508edd/share#90a63586f182d9e3368a5dce5460220d595b4d678e30a18f)>
 - PDF: `docs/report/final-report.pdf`
 
 ## 10. Créditos y licencias
