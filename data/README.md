@@ -4,7 +4,7 @@ Los datos completos **no** se versionan. Documenten aquí:
 
 | Conjunto | Fuente / enlace | Licencia | Tamaño | Uso |
 |---|---|---|---|---|
-| <nombre> | <https://...> | <licencia> | <n.º de ejemplos> | entrenamiento / validación / prueba |
+| <nombre> | <https://portalestadistico.pj.gob.pe/dashboards/carga-procesal/> | <licencia> | <n.º de ejemplos> | entrenamiento / validación / prueba |
 
 **Descarga:**
 ```bash
